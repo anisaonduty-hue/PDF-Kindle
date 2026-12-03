@@ -1,0 +1,6 @@
+{
+  "name": "Lembar — Perpustakaan & Pembaca PDF Kindle",
+  "description": "Aplikasi pembaca buku PDF bergaya Kindle dengan pengatur jilid, penanda halaman terakhir dibaca, dan ringkasan cerdas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
